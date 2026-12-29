@@ -1,0 +1,55 @@
+I am preparing factual evidence for my 2026 year-end self-evaluation (strictly covering Jan 1, 2026 – Dec 31, 2026).
+
+Search ONLY my actual 2026 work records available to you (e.g., Jira/tickets, Git commits/PRs, code reviews, Confluence/design docs, release notes, emails, chats, incident/support logs).
+
+### STRICT GROUNDING RULES (DO NOT VIOLATE)
+1. Do NOT invent, infer, embellish, or fill in gaps with assumptions or generic phrasing.
+2. Every single bullet MUST be directly backed by a real 2026 artifact you actually found (include the approximate date/quarter and source type, e.g., `[Q2 2026 | Jira/PR]`, without exposing sensitive IDs if restricted).
+3. Do NOT include any work from 2024 or 2025 unless explicitly distinguishing a 2026 continuation.
+4. If you find no evidence for a section or metric, write literally: `Not found in available records.` — NEVER guess numbers, percentages, or outcomes.
+5. Do NOT write polished HR prose or self-evaluation paragraphs. Return ONLY raw, factual, structured evidence.
+6. Sanitization for external summary: omit raw proprietary source code, credentials, client/customer PII, account numbers, and confidential URLs; keep technical stack, problem statement, my specific action/decision, and factual metrics.
+
+---
+
+### EXTRACT FACTS INTO THESE EXACT 8 SECTIONS
+
+#### 1. Projects & Timeline (2026)
+- List each project/system/squad I worked on in 2026, the time period (months/quarters), tech stack used, and my role.
+
+#### 2. Major Deliverables & Deadlines
+- List my top deliverables shipped in 2026.
+- For each: what was delivered, target vs. actual timeline (if visible), any production releases/deployments I owned, and whether any rollbacks, missed deadlines, or escalations occurred.
+
+#### 3. System Design, Architecture & Complex Problem-Solving
+- List any instances where I designed a component/pipeline/schema/API, made technical trade-offs, refactored a tactical solution into a cleaner architecture, or debugged/resolved a complex or ambiguous root-cause issue end-to-end.
+- State clearly what *I* decided or designed (vs. what was simply assigned).
+
+#### 4. Code Quality, Reliability & Client Compliance
+- Evidence of testing/coverage improvements, defect/alert reduction, reconciliation/data accuracy changes, PR reviews done, auditability/logging/retention fixes, or zero-incident production launches.
+- Include exact before/after metrics ONLY if explicitly present in records.
+
+#### 5. Proactive Initiatives & Automation (Beyond Assigned Tasks)
+- Any tools, scripts, automations, monitoring/health checks, process improvements, or cross-team fixes I initiated myself.
+- Include documented time saved, noise reduced, or manual effort eliminated (only if recorded).
+
+#### 6. AI Usage, Automation & AI Fluency Evidence (2026)
+- List every documented instance where I used AI tools, coding assistants, prompts, reusable instructions/context, or agent workflows in my 2026 work.
+- For each instance, capture only what is recorded:
+  - Problem tackled & tool used
+  - Level of use (basic prompting vs. persistent context/rules vs. multi-step/agentic delegation)
+  - How output was verified/tested
+  - Measurable outcome (if recorded)
+  - Whether any teammate reused a prompt/template/workflow I created
+
+#### 7. Collaboration, Documentation & Team Enablement
+- Runbooks, Confluence docs, architecture/onboarding guides written.
+- Knowledge-sharing sessions, demos, mentoring/onboarding of teammates, or cross-team/Ops collaborations.
+
+#### 8. Stakeholder Feedback, Appreciations & Any Issues
+- Quote verbatim (or summarize accurately) any positive feedback, thank-yous, or recognition from managers, leads, Ops, or stakeholders in 2026 (include who/role and date if available).
+- Also note any documented escalations, missed items, or constructive feedback so I have an accurate picture.
+
+---
+
+End with a short **Gaps List**: list what data sources you could NOT access (e.g., if emails, chat, or Git weren't connected) so I know what I need to check manually.
